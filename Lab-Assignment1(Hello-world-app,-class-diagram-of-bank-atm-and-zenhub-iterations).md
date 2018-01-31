@@ -1,14 +1,24 @@
-Harish Chandra Jyoshi
+****Harish Chandra Jyoshi****
 
-Class ID 09
+****Class ID 09****
 
-Team 8_2
+****Team 8_2****
 
-Sai Nagarjuna Kolla
+***** Drawn class diagram for bank atm in creately.****
 
-Class ID 12
+***** Created iterations in zenhub. ****
 
-Team 8_2
+
+****Sai Nagarjuna Kolla****
+
+****Class ID 12****
+
+****Team 8_2****
+
+***** Created Hello world app using android studio.****
+
+***** Documented the work and created a wiki page.****
+
 
 References : Quora n Youtube.
 

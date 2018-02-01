@@ -48,11 +48,11 @@ Hello world app in android Phone
 
 Zenhub iteration1
 
-![](https://github.com/sai-kolla/CS5551_team-8_2_LabAssignments/blob/master/Documentation/ZENHUB%20ITERATION%201.PNG)
+![](https://github.com/CS5551-team8-2-LabAssignments/CS5551_team-8_2_LabAssignments/blob/master/Documentation/ZENHUB%20ITERATION%201.PNG)
 
 Zenhub iteration2
 
-![](https://github.com/sai-kolla/CS5551_team-8_2_LabAssignments/blob/master/Documentation/ZENHUB%20ITERATION%202.PNG)
+![](https://github.com/CS5551-team8-2-LabAssignments/CS5551_team-8_2_LabAssignments/blob/master/Documentation/ZENHUB%20ITERATION%202.PNG)
 
 Zenhub iteration3
 

@@ -19,6 +19,7 @@
 
 ***** Documented the work and created a wiki page.****
 
+ ![](https://github.com/CS5551-team8-2-LabAssignments/CS5551_team-8_2_LabAssignments/blob/master/Documentation/contribution.PNG)
 
 References : Quora n Youtube.
 
